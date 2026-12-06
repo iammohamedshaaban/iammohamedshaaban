@@ -3,7 +3,7 @@
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="40%" /><br> 
 
 ### Hi there 👋, I'm *Mohamed Shaaban*
-#### 🧑‍💻 Frontend Developer | Computer Science Student at El-Shorouk Academy | Trainee at group leader in DEPI
+#### 🧑‍💻 Fullstack.NET Developer | Computer Science Student at El-Shorouk Academy
 
 </div>
 
